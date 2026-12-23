@@ -82,11 +82,6 @@ Online Student Academic Record System for managing students, faculty, courses, e
 
 🔗 [Live Demo](https://orbit-academic.onrender.com)
 
-### 8. IPL Prediction
-Interactive cricket prediction platform for predicting match scores and winning teams, earning points and competing on leaderboards.
-
-🔗 [Live Demo](https://ipl-tikka-track.lovable.app/)
-
 ---
 
 ## 📊 GitHub Statistics
